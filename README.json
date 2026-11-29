@@ -25,11 +25,11 @@
                     "id": 39464018,
                     "language": "Python",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-28T02:08:33Z",
-                    "open_issues": 611,
+                    "last_commit": "2026-11-28T22:06:42Z",
+                    "open_issues": 633,
                     "owner": "apache",
                     "repo": "superset",
-                    "stars": 75710,
+                    "stars": 75728,
                     "topics": [
                       "analytics",
                       "apache",
@@ -66,10 +66,10 @@
                     "language": "TypeScript",
                     "license": "BSD-2-Clause",
                     "last_commit": "2026-11-25T08:06:33Z",
-                    "open_issues": 786,
+                    "open_issues": 785,
                     "owner": "getredash",
                     "repo": "redash",
-                    "stars": 28908,
+                    "stars": 28911,
                     "topics": [
                       "analytics",
                       "athena",
@@ -107,7 +107,7 @@
                     "language": "Ruby",
                     "license": "MIT",
                     "last_commit": "2026-11-08T07:37:09Z",
-                    "open_issues": 32,
+                    "open_issues": 33,
                     "owner": "ankane",
                     "repo": "blazer",
                     "stars": 4807,
@@ -135,7 +135,7 @@
                     "open_issues": 415,
                     "owner": "running-elephant",
                     "repo": "datart",
-                    "stars": 2309,
+                    "stars": 2308,
                     "topics": [
                       "analytics",
                       "bi",
@@ -177,7 +177,7 @@
                     "open_issues": 43,
                     "owner": "shzlw",
                     "repo": "poli",
-                    "stars": 1973,
+                    "stars": 1972,
                     "topics": [
                       "bigdata",
                       "business-intelligence",
@@ -209,7 +209,7 @@
                     "open_issues": 78,
                     "owner": "mariusandra",
                     "repo": "insights",
-                    "stars": 1125,
+                    "stars": 1124,
                     "topics": [
                       "business-intelligence",
                       "dashboard",
@@ -239,7 +239,7 @@
                     "open_issues": 17,
                     "owner": "tellery",
                     "repo": "tellery",
-                    "stars": 360,
+                    "stars": 359,
                     "topics": [
                       "analytics",
                       "bigquery",
@@ -289,7 +289,7 @@
                     "open_issues": 26,
                     "owner": "mara",
                     "repo": "mara-pipelines",
-                    "stars": 2087,
+                    "stars": 2086,
                     "topics": [
                       "data",
                       "data-integration",
@@ -317,7 +317,7 @@
                     "open_issues": 167,
                     "owner": "embulk",
                     "repo": "embulk",
-                    "stars": 1782,
+                    "stars": 1781,
                     "topics": [
                       "bulk-loader",
                       "embulk"
@@ -355,7 +355,7 @@
                     "open_issues": 26,
                     "owner": "elementary-data",
                     "repo": "elementary",
-                    "stars": 2437,
+                    "stars": 2439,
                     "topics": [
                       "analytics-engineer",
                       "bigquery",
@@ -426,7 +426,7 @@
                     "open_issues": 60,
                     "owner": "Netflix",
                     "repo": "metacat",
-                    "stars": 1693,
+                    "stars": 1692,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T05:50:11.965Z"
@@ -555,7 +555,7 @@
                     "open_issues": 26,
                     "owner": "elementary-data",
                     "repo": "elementary",
-                    "stars": 2437,
+                    "stars": 2439,
                     "topics": [
                       "analytics-engineer",
                       "bigquery",
@@ -604,11 +604,11 @@
                     "id": 204164353,
                     "language": "Java",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-27T17:33:35Z",
-                    "open_issues": 608,
+                    "last_commit": "2026-11-28T08:09:53Z",
+                    "open_issues": 609,
                     "owner": "kestra-io",
                     "repo": "kestra",
-                    "stars": 30389,
+                    "stars": 30388,
                     "topics": [
                       "ai-agents",
                       "automation",
@@ -650,7 +650,7 @@
                     "open_issues": 198,
                     "owner": "spotify",
                     "repo": "luigi",
-                    "stars": 18798,
+                    "stars": 18797,
                     "topics": [
                       "hadoop",
                       "luigi",
@@ -673,11 +673,11 @@
                     "id": 488804911,
                     "language": "Rust",
                     "license": "NOASSERTION",
-                    "last_commit": "2026-11-27T22:40:15Z",
-                    "open_issues": 861,
+                    "last_commit": "2026-11-28T21:15:09Z",
+                    "open_issues": 863,
                     "owner": "windmill-labs",
                     "repo": "windmill",
-                    "stars": 18751,
+                    "stars": 18757,
                     "topics": [
                       "ai-agents",
                       "airflow-alternative",
@@ -768,7 +768,7 @@
                     "open_issues": 130,
                     "owner": "orchest",
                     "repo": "orchest",
-                    "stars": 4128,
+                    "stars": 4127,
                     "topics": [
                       "airflow",
                       "cloud",
@@ -809,7 +809,7 @@
                     "open_issues": 0,
                     "owner": "DataCater",
                     "repo": "datacater",
-                    "stars": 82,
+                    "stars": 81,
                     "topics": [
                       "apache-kafka",
                       "cloud-native",
@@ -892,7 +892,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T03:34:39.631Z",
+    "last_updated": "2026-11-29T02:41:15.891Z",
     "original_repository_info": {
       "archived": false,
       "description": "Actively curated list of awesome BI tools. PRs welcome!",

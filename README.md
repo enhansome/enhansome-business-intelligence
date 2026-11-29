@@ -103,13 +103,13 @@ ToC split by SaaS and OSS (Open Source Software):
       * [Viur](https://www.viurdata.com/)
 
   * **OSS**
-    * [Superset](https://github.com/airbnb/superset) ⭐ 75,710 | 🐛 611 | 🌐 Python | 📅 2026-11-28
-    * [Redash](https://github.com/getredash/redash) ⭐ 28,908 | 🐛 786 | 🌐 TypeScript | 📅 2026-11-25
-    * [blazer](https://github.com/ankane/blazer) ⭐ 4,807 | 🐛 32 | 🌐 Ruby | 📅 2026-11-08 by Instacart
-    * [Datart](https://github.com/running-elephant/datart) ⭐ 2,309 | 🐛 415 | 🌐 TypeScript | 📅 2025-02-10 (CN only language support)
-    * [poli](https://github.com/shzlw/poli) ⭐ 1,973 | 🐛 43 | 🌐 Java | 📅 2023-01-06
-    * [Insights](https://github.com/mariusandra/insights) ⭐ 1,125 | 🐛 78 | 🌐 JavaScript | 📅 2025-12-09
-    * [Tellery](https://github.com/tellery/tellery) ⭐ 360 | 🐛 17 | 🌐 TypeScript | 📅 2026-11-24
+    * [Superset](https://github.com/airbnb/superset) ⭐ 75,728 | 🐛 633 | 🌐 Python | 📅 2026-11-28
+    * [Redash](https://github.com/getredash/redash) ⭐ 28,911 | 🐛 785 | 🌐 TypeScript | 📅 2026-11-25
+    * [blazer](https://github.com/ankane/blazer) ⭐ 4,807 | 🐛 33 | 🌐 Ruby | 📅 2026-11-08 by Instacart
+    * [Datart](https://github.com/running-elephant/datart) ⭐ 2,308 | 🐛 415 | 🌐 TypeScript | 📅 2025-02-10 (CN only language support)
+    * [poli](https://github.com/shzlw/poli) ⭐ 1,972 | 🐛 43 | 🌐 Java | 📅 2023-01-06
+    * [Insights](https://github.com/mariusandra/insights) ⭐ 1,124 | 🐛 78 | 🌐 JavaScript | 📅 2025-12-09
+    * [Tellery](https://github.com/tellery/tellery) ⭐ 359 | 🐛 17 | 🌐 TypeScript | 📅 2026-11-24
     * [Chartbrew](https://chartbrew.com/)
     * [evidence](https://evidence.dev)
     * [just-dashboard](https://kantord.github.io/just-dashboard/)
@@ -150,8 +150,8 @@ ToC split by SaaS and OSS (Open Source Software):
     * [WhereScape](https://www.wherescape.com/)
 
   * **OSS**
-    * [Mara](https://github.com/mara/data-integration) ⭐ 2,087 | 🐛 26 | 🌐 Python | 📅 2023-12-15 by Project A
-    * [embulk](https://github.com/embulk/embulk) ⭐ 1,782 | 🐛 167 | 🌐 Java | 📅 2026-10-08
+    * [Mara](https://github.com/mara/data-integration) ⭐ 2,086 | 🐛 26 | 🌐 Python | 📅 2023-12-15 by Project A
+    * [embulk](https://github.com/embulk/embulk) ⭐ 1,781 | 🐛 167 | 🌐 Java | 📅 2026-10-08
     * [Beam](https://beam.apache.org/) by Apache
     * [dbt (data build tool)](https://www.getdbt.com/) by Fishtown Analytics
     * [Talend Open Studio](https://www.talend.com/products/talend-open-studio/)
@@ -170,9 +170,9 @@ ToC split by SaaS and OSS (Open Source Software):
     * [Stemma](https://www.stemma.ai) by Amundsen creators
 
   * **OSS**
-    * [elementary-lineage](https://github.com/elementary-data/elementary-lineage) ⭐ 2,437 | 🐛 26 | 🌐 HTML | 📅 2026-11-27
+    * [elementary-lineage](https://github.com/elementary-data/elementary-lineage) ⭐ 2,439 | 🐛 26 | 🌐 HTML | 📅 2026-11-27
     * [Marquez](https://github.com/MarquezProject/marquez) ⭐ 2,316 | 🐛 258 | 🌐 Java | 📅 2026-11-23 by The We Company
-    * [Metacat](https://github.com/Netflix/metacat) ⭐ 1,693 | 🐛 60 | 🌐 Java | 📅 2026-11-19 by Netflix
+    * [Metacat](https://github.com/Netflix/metacat) ⭐ 1,692 | 🐛 60 | 🌐 Java | 📅 2026-11-19 by Netflix
     * [Open Data Discovery](https://github.com/opendatadiscovery/odd-platform) ⭐ 1,442 | 🐛 148 | 🌐 Java | 📅 2026-10-19
     * [spline](https://github.com/AbsaOSS/spline) ⭐ 669 | 🐛 46 | 🌐 Scala | 📅 2026-11-04 by Absa
     * [Amundsen](https://github.com/lyft/amundsenfrontendlibrary) ⚠️ Archived by Lyft
@@ -190,7 +190,7 @@ ToC split by SaaS and OSS (Open Source Software):
     * [soda](https://www.soda.io)
 
   * **OSS**
-    * [Elementary](https://github.com/elementary-data/elementary) ⭐ 2,437 | 🐛 26 | 🌐 HTML | 📅 2026-11-27
+    * [Elementary](https://github.com/elementary-data/elementary) ⭐ 2,439 | 🐛 26 | 🌐 HTML | 📅 2026-11-27
     * [DataKitchen](https://datakitchen.io/)
     * [DQO](https://dqo.ai)
     * [Monosi](https://www.monosi.dev)
@@ -204,9 +204,9 @@ ToC split by SaaS and OSS (Open Source Software):
     * [Google Cloud Composer](https://cloud.google.com/composer)
 
   * **OSS / Open Core**
-    * [Kestra](https://github.com/kestra-io/kestra) ⭐ 30,389 | 🐛 608 | 🌐 Java | 📅 2026-11-27
-    * [Luigi](https://github.com/spotify/luigi) ⭐ 18,798 | 🐛 198 | 🌐 Python | 📅 2026-11-26 by Spotify
-    * [Windmill](https://github.com/windmill-labs/windmill) ⭐ 18,751 | 🐛 861 | 🌐 Rust | 📅 2026-11-27
+    * [Kestra](https://github.com/kestra-io/kestra) ⭐ 30,388 | 🐛 609 | 🌐 Java | 📅 2026-11-28
+    * [Luigi](https://github.com/spotify/luigi) ⭐ 18,797 | 🐛 198 | 🌐 Python | 📅 2026-11-26 by Spotify
+    * [Windmill](https://github.com/windmill-labs/windmill) ⭐ 18,757 | 🐛 863 | 🌐 Rust | 📅 2026-11-28
     * [Pinball](https://github.com/pinterest/pinball) ⚠️ Archived by Pinterest
     * [Pipelinewise](https://github.com/transferwise/pipelinewise) ⭐ 663 | 🐛 92 | 🌐 Python | 📅 2026-11-27 by TransferWise
     * [Airflow](https://airflow.incubator.apache.org/) by Apache
@@ -350,4 +350,4 @@ ToC split by SaaS and OSS (Open Source Software):
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
