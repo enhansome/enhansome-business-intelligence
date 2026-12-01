@@ -103,9 +103,9 @@ ToC split by SaaS and OSS (Open Source Software):
       * [Viur](https://www.viurdata.com/)
 
   * **OSS**
-    * [Superset](https://github.com/airbnb/superset) ⭐ 75,742 | 🐛 638 | 🌐 Python | 📅 2026-11-30
-    * [Redash](https://github.com/getredash/redash) ⭐ 28,913 | 🐛 785 | 🌐 TypeScript | 📅 2026-11-25
-    * [blazer](https://github.com/ankane/blazer) ⭐ 4,806 | 🐛 33 | 🌐 Ruby | 📅 2026-11-08 by Instacart
+    * [Superset](https://github.com/airbnb/superset) ⭐ 75,758 | 🐛 658 | 🌐 Python | 📅 2026-12-01
+    * [Redash](https://github.com/getredash/redash) ⭐ 28,917 | 🐛 784 | 🌐 TypeScript | 📅 2026-12-01
+    * [blazer](https://github.com/ankane/blazer) ⭐ 4,807 | 🐛 34 | 🌐 Ruby | 📅 2026-11-08 by Instacart
     * [Datart](https://github.com/running-elephant/datart) ⭐ 2,308 | 🐛 415 | 🌐 TypeScript | 📅 2025-02-10 (CN only language support)
     * [poli](https://github.com/shzlw/poli) ⭐ 1,972 | 🐛 43 | 🌐 Java | 📅 2023-01-06
     * [Insights](https://github.com/mariusandra/insights) ⭐ 1,124 | 🐛 78 | 🌐 JavaScript | 📅 2025-12-09
@@ -170,11 +170,11 @@ ToC split by SaaS and OSS (Open Source Software):
     * [Stemma](https://www.stemma.ai) by Amundsen creators
 
   * **OSS**
-    * [elementary-lineage](https://github.com/elementary-data/elementary-lineage) ⭐ 2,439 | 🐛 25 | 🌐 HTML | 📅 2026-11-29
-    * [Marquez](https://github.com/MarquezProject/marquez) ⭐ 2,316 | 🐛 258 | 🌐 Java | 📅 2026-11-23 by The We Company
+    * [elementary-lineage](https://github.com/elementary-data/elementary-lineage) ⭐ 2,439 | 🐛 24 | 🌐 HTML | 📅 2026-11-30
+    * [Marquez](https://github.com/MarquezProject/marquez) ⭐ 2,317 | 🐛 258 | 🌐 Java | 📅 2026-11-23 by The We Company
     * [Metacat](https://github.com/Netflix/metacat) ⭐ 1,692 | 🐛 60 | 🌐 Java | 📅 2026-11-19 by Netflix
     * [Open Data Discovery](https://github.com/opendatadiscovery/odd-platform) ⭐ 1,442 | 🐛 148 | 🌐 Java | 📅 2026-10-19
-    * [spline](https://github.com/AbsaOSS/spline) ⭐ 669 | 🐛 46 | 🌐 Scala | 📅 2026-11-04 by Absa
+    * [spline](https://github.com/AbsaOSS/spline) ⭐ 669 | 🐛 47 | 🌐 Scala | 📅 2026-12-01 by Absa
     * [Amundsen](https://github.com/lyft/amundsenfrontendlibrary) ⚠️ Archived by Lyft
     * [Datahub Project](https://datahubproject.io)
 
@@ -190,7 +190,7 @@ ToC split by SaaS and OSS (Open Source Software):
     * [soda](https://www.soda.io)
 
   * **OSS**
-    * [Elementary](https://github.com/elementary-data/elementary) ⭐ 2,439 | 🐛 25 | 🌐 HTML | 📅 2026-11-29
+    * [Elementary](https://github.com/elementary-data/elementary) ⭐ 2,439 | 🐛 24 | 🌐 HTML | 📅 2026-11-30
     * [DataKitchen](https://datakitchen.io/)
     * [DQO](https://dqo.ai)
     * [Monosi](https://www.monosi.dev)
@@ -204,11 +204,11 @@ ToC split by SaaS and OSS (Open Source Software):
     * [Google Cloud Composer](https://cloud.google.com/composer)
 
   * **OSS / Open Core**
-    * [Kestra](https://github.com/kestra-io/kestra) ⭐ 30,396 | 🐛 611 | 🌐 Java | 📅 2026-11-29
-    * [Luigi](https://github.com/spotify/luigi) ⭐ 18,797 | 🐛 196 | 🌐 Python | 📅 2026-11-29 by Spotify
-    * [Windmill](https://github.com/windmill-labs/windmill) ⭐ 18,771 | 🐛 865 | 🌐 Rust | 📅 2026-11-30
+    * [Kestra](https://github.com/kestra-io/kestra) ⭐ 30,407 | 🐛 639 | 🌐 Java | 📅 2026-12-01
+    * [Luigi](https://github.com/spotify/luigi) ⭐ 18,798 | 🐛 197 | 🌐 Python | 📅 2026-11-29 by Spotify
+    * [Windmill](https://github.com/windmill-labs/windmill) ⭐ 18,787 | 🐛 873 | 🌐 Rust | 📅 2026-12-01
     * [Pinball](https://github.com/pinterest/pinball) ⚠️ Archived by Pinterest
-    * [Pipelinewise](https://github.com/transferwise/pipelinewise) ⭐ 663 | 🐛 92 | 🌐 Python | 📅 2026-11-27 by TransferWise
+    * [Pipelinewise](https://github.com/transferwise/pipelinewise) ⭐ 663 | 🐛 92 | 🌐 Python | 📅 2026-12-01 by TransferWise
     * [Airflow](https://airflow.incubator.apache.org/) by Apache
     * [Azkaban](https://azkaban.github.io/)
     * [Dagster](https://dagster.io)
@@ -350,4 +350,4 @@ ToC split by SaaS and OSS (Open Source Software):
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
